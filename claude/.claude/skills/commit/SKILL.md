@@ -1,6 +1,9 @@
 ---
 name: commit
 description: Commit message formatting and guidelines
+triggers:
+  - commit and push
+  - cmp
 ---
 
 # Commit
