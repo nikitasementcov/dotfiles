@@ -126,7 +126,8 @@ brew install --cask spotify
 brew install spotify-tui
 brew install --cask raycast
 brew install --cask karabiner-elements
-brew install --cask postman
+# brew install --cask postman
+brew install --cask bruno
 # brew install --cask rize
 brew install --cask nikitabobko/tap/aerospace
 brew install --cask anki
