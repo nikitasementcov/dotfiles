@@ -116,6 +116,7 @@ brew install mole
 brew install anomalyco/tap/opencode
 brew install --cask claude-code
 brew install --cask docker
+brew install --cask gcloud-cli
 brew install docker-compose
 brew install --cask telegram
 brew install --cask notion
