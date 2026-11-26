@@ -12,6 +12,8 @@ asdf global nodejs latest
 asdf plugin add python
 asdf install python latest
 asdf global python latest
+asdf exec python3 -m pip install --user PyYAML
+asdf reshim python
 
 asdf plugin add rust
 asdf install rust latest

@@ -56,7 +56,7 @@ How the layering works:
 
 - Main bootstrap is `./install.sh`; on macOS it installs Xcode CLT, Homebrew, `asdf`, global pnpm packages, then runs `sudo ./brew.sh`.
 - `./brew.sh` is not a declarative Brewfile; it performs `brew update`, `brew upgrade`, installs packages/casks, changes shells, and runs `brew cleanup`.
-- `./asdf.sh` installs latest Node.js, Python, Rust, Java `openjdk-17`, and latest pnpm via asdf.
+- `./asdf.sh` installs latest Node.js, Python (plus `PyYAML` via `pip --user`), Rust, Java `openjdk-17`, and latest pnpm via asdf.
 - `./pnpm-globals.sh` installs global `oxlint` and `oxfmt`, temporarily adding `$HOME/Library/pnpm/bin` to `PATH` if needed.
 - On Omarchy/Arch, `./install.sh` runs `./arch.sh` (idempotent `pacman`/`yay -S --needed`), `./mise.sh` (`mise use --global` for python, rust, java `openjdk-17`, pnpm), and `./pnpm-globals.sh`.
 - `./claude.sh` is idempotent and manages Claude Code marketplaces/plugins; it requires the `claude` CLI from the `claude-code` cask.
